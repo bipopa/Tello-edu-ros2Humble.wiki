@@ -2,4 +2,5 @@
 
 
 
-## Requisitos para usar los drones DJI Tello
+## Especificaciones de los drones
+
