@@ -1,4 +1,5 @@
-# Welcome to the Tello-edu-ros2Humble wiki!
+# Bienvenidos a la wiki Tello-edu-ros2Humble wiki
 
 
-Hola
+
+## Requisitos para usar los drones DJI Tello
